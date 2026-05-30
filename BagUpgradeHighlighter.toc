@@ -1,0 +1,8 @@
+## Interface: 120005
+## Title: Bag Upgrade Highlighter
+## Notes: Highlights bag equipment with a higher item level than your equipped gear.
+## Author: Codex
+## Version: 1.1.1
+## SavedVariables: BagUpgradeHighlighterDB
+
+BagUpgradeHighlighter.lua
